@@ -1,160 +1,224 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Weslley | Currículo Profissional</title>
-  <meta name="description" content="Currículo profissional de Weslley.">
-  <meta name="theme-color" content="#101923">
-  <style>
-    :root {
-      --background: #101923;
-      --surface: #172635;
-      --accent: #91AFC5;
-      --accent-light: #C3D4E0;
-      --text: #F0F4F7;
-      --muted: #AAB8C6;
-      --border: #344859;
-    }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: "Segoe UI", Arial, sans-serif;
-      background: var(--background);
-      color: var(--text);
-      line-height: 1.7;
-    }
-    a { color: inherit; text-decoration: none; }
-    .container { width: min(1080px, 90%); margin: auto; }
-
-    header {
-      background: rgba(16, 25, 35, 0.96);
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 10;
-    }
-    .navbar {
-      min-height: 76px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .logo { font-size: 24px; font-weight: 800; }
-    .logo span, h1 span { color: var(--accent); }
-    nav a { font-size: 13px; color: var(--muted); }
-
-    .hero {
-      padding: 105px 0 85px;
-      background: radial-gradient(ellipse at 80% 20%, rgba(74, 110, 139, 0.18), transparent 55%);
-    }
-    .eyebrow, small {
-      color: var(--accent);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-    }
-    h1 {
-      font-size: clamp(44px, 8vw, 76px);
-      line-height: 1.05;
-      letter-spacing: -2px;
-      margin: 18px 0 30px;
-    }
-    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
-    .button {
-      padding: 12px 22px;
-      border-radius: 5px;
-      border: 1px solid var(--accent);
-      font: 700 13px "Segoe UI", Arial, sans-serif;
-      cursor: pointer;
-    }
-    .button-primary { background: var(--accent); color: #101923; }
-    .button-secondary { background: transparent; color: var(--accent-light); }
-
-    #contato { padding: 65px 0; border-top: 1px solid var(--border); }
-    h2 { font-size: 27px; margin-bottom: 24px; }
-    .contact-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 30px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 40px;
-    }
-    small { display: block; }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 28px 0;
-      text-align: center;
-      color: var(--muted);
-      font-size: 12px;
-    }
-
-    @media print {
-      :root {
-        --background: #FFFFFF;
-        --surface: #F2F4F6;
-        --accent: #36566F;
-        --text: #172635;
-        --muted: #4C5965;
-        --border: #D5DCE2;
-      }
-      header, .actions { display: none; }
-      .hero { padding: 35px 0; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weslley | Currículo Profissional</title>
+<meta name="description" content="Currículo profissional de Weslley. Formação, experiência, competências e qualificações.">
+<meta name="theme-color" content="#101923">
+<style>
+:root{--background:#101923;--surface:#172635;--surface-light:#203447;--accent:#91AFC5;--accent-light:#C3D4E0;--text:#F0F4F7;--muted:#AAB8C6;--border:#344859;--white:#FFFFFF}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Arial,sans-serif;background:var(--background);color:var(--text);line-height:1.7}
+a{color:inherit;text-decoration:none}
+.container{width:min(1080px,90%);margin:auto}
+header{background:rgba(16,25,35,.96);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}
+.navbar{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:24px;font-weight:800;letter-spacing:2px;color:var(--white)}
+.logo span,.hero h1 span{color:var(--accent)}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{font-size:13px;color:var(--muted);transition:.3s}
+nav a:hover{color:var(--white)}
+.hero{padding:105px 0 85px;background:radial-gradient(ellipse at 80% 20%,rgba(74,110,139,.18),transparent 55%)}
+.eyebrow{color:var(--accent);font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-bottom:18px}
+.hero h1{font-size:clamp(44px,8vw,76px);line-height:1.05;letter-spacing:-3px;margin-bottom:30px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.button{display:inline-block;padding:12px 22px;border-radius:5px;font-size:13px;font-weight:700;transition:.3s;cursor:pointer;border:1px solid var(--accent)}
+.button-primary{background:var(--accent);color:#101923}
+.button-secondary{color:var(--accent-light);background:transparent}
+.button:hover{transform:translateY(-3px);opacity:.85}
+section{padding:65px 0;border-top:1px solid var(--border)}
+.section-heading{margin-bottom:32px}
+.section-number{font-size:12px;color:var(--accent);letter-spacing:2px;font-weight:700}
+.section-heading h2{font-size:27px;margin-top:5px;font-weight:650}
+.section-heading p{color:var(--muted);font-size:14px;margin-top:8px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:25px;transition:.3s}
+.card:hover{border-color:var(--accent);transform:translateY(-3px)}
+.card h3{font-size:17px;margin-bottom:9px}
+.card p{font-size:14px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.profile-box{max-width:850px;color:#C4D0D9;font-size:15px}
+.objective{margin-top:22px;padding:20px;background:var(--surface);border-left:3px solid var(--accent);border-radius:4px}
+.objective h3{color:var(--accent-light);font-size:14px;margin-bottom:7px}
+.timeline{display:grid;gap:18px}
+.timeline-item{padding:23px;border-left:2px solid var(--accent);background:var(--surface);border-radius:0 7px 7px 0}
+.timeline-item h3{font-size:17px}
+.company{color:var(--accent);font-size:13px;margin:4px 0 12px}
+.timeline-item p{color:var(--muted);font-size:14px}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skill{padding:9px 15px;background:var(--surface-light);border:1px solid var(--border);border-radius:4px;color:var(--accent-light);font-size:13px}
+.education-item{background:var(--surface);padding:20px;border:1px solid var(--border);border-radius:6px;margin-bottom:14px}
+.education-item h3{font-size:16px}
+.education-item p{font-size:13px;color:var(--muted);margin-top:5px}
+.contact-box{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:30px;display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.contact-item small{display:block;color:var(--accent);font-size:11px;letter-spacing:1px;margin-bottom:5px}
+.contact-item p,.contact-item a{font-size:14px;color:var(--text);overflow-wrap:anywhere}
+footer{border-top:1px solid var(--border);padding:28px 0;text-align:center;color:var(--muted);font-size:12px}
+@media (max-width:650px){
+.navbar{padding:15px 0;align-items:flex-start;flex-direction:column}
+nav{gap:12px}
+.hero{padding:75px 0 60px}
+.hero h1{letter-spacing:-2px}
+.grid,.contact-box{grid-template-columns:1fr}
+section{padding:48px 0}
+}
+@media print{
+:root{--background:#FFF;--surface:#F2F4F6;--surface-light:#E8EDF1;--text:#172635;--muted:#4C5965;--border:#D5DCE2;--accent:#36566F;--accent-light:#36566F;--white:#172635}
+body{background:white;color:#172635;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+header,.actions{display:none}
+.hero{padding:35px 0}
+section{padding:25px 0;break-inside:avoid}
+.card,.timeline-item,.education-item{break-inside:avoid}
+}
+</style>
 </head>
 <body>
+<header>
+<div class="container navbar">
+<a href="#" class="logo">W<span>.</span></a>
+<nav>
+<a href="#perfil">Perfil</a>
+<a href="#experiencia">Experiência</a>
+<a href="#formacao">Formação</a>
+<a href="#competencias">Competências</a>
+<a href="#contato">Contato</a>
+</nav>
+</div>
+</header>
+<main>
 
-  <header>
-    <div class="container navbar">
-      <a href="#" class="logo">W<span>.</span></a>
-      <nav><a href="#contato">Contato</a></nav>
-    </div>
-  </header>
+<section class="hero" style="border:none">
+<div class="container">
+<p class="eyebrow">Currículo profissional</p>
+<h1>WESLLEY<span>.</span></h1>
+<div class="actions">
+<a href="#contato" class="button button-primary">Entrar em contato</a>
+<button onclick="window.print()" class="button button-secondary">Salvar em PDF</button>
+</div>
+</div>
+</section>
 
-  <main>
-    <section class="hero">
-      <div class="container">
-        <p class="eyebrow">Currículo profissional</p>
-        <h1>WESLLEY<span>.</span></h1>
-        <div class="actions">
-          <a href="#contato" class="button button-primary">Entrar em contato</a>
-          <button onclick="window.print()" class="button button-secondary">Salvar em PDF</button>
-        </div>
-      </div>
-    </section>
+<section id="perfil">
+<div class="container">
+<div class="section-heading">
+<span class="section-number">01 / PERFIL</span>
+<h2>Sobre mim</h2>
+<p>Apresentação e direcionamento profissional.</p>
+</div>
+<div class="profile-box">
+[ INSERIR APRESENTAÇÃO PROFISSIONAL COMPLETA DO WESLLEY. FALAR SOBRE TRAJETÓRIA, FORMAÇÃO, INTERESSES E DIFERENCIAIS. ]
+<div class="objective">
+<h3>OBJETIVO PROFISSIONAL</h3>
+<p>[ DESCREVA A POSIÇÃO OU ÁREA PROFISSIONAL QUE DESEJA ALCANÇAR. ]</p>
+</div>
+</div>
+</div>
+</section>
 
-    <section id="contato">
-      <div class="container">
-        <h2>Contato profissional</h2>
-        <div class="contact-box">
-          <div>
-            <small>Telefone</small>
-            <p>+55 95 99128-4859</p>
-          </div>
-          <div>
-            <small>Localização</small>
-            <p>Boa Vista · Roraima · Brasil</p>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
+<section id="experiencia">
+<div class="container">
+<div class="section-heading">
+<span class="section-number">02 / TRAJETÓRIA</span>
+<h2>Experiência profissional</h2>
+<p>Histórico de atuação e atividades desenvolvidas.</p>
+</div>
+<div class="timeline">
+<article class="timeline-item">
+<h3>[ CARGO OU FUNÇÃO ]</h3>
+<div class="company">[ EMPRESA / INSTITUIÇÃO ] · [ PERÍODO ]</div>
+<p>[ DESCREVA AS RESPONSABILIDADES, ATIVIDADES E PRINCIPAIS RESULTADOS. ]</p>
+</article>
+<article class="timeline-item">
+<h3>[ CARGO OU FUNÇÃO ]</h3>
+<div class="company">[ EMPRESA / INSTITUIÇÃO ] · [ PERÍODO ]</div>
+<p>[ DESCREVA AS RESPONSABILIDADES, ATIVIDADES E PRINCIPAIS RESULTADOS. ]</p>
+</article>
+</div>
+</div>
+</section>
 
-  <footer>
-    <div class="container">
-      <p>WESLLEY · CURRÍCULO PROFISSIONAL</p>
-      <p>© <span id="year"></span> · Todos os direitos reservados.</p>
-    </div>
-  </footer>
+<section id="formacao">
+<div class="container">
+<div class="section-heading">
+<span class="section-number">03 / EDUCAÇÃO</span>
+<h2>Formação acadêmica</h2>
+<p>Histórico educacional e desenvolvimento técnico.</p>
+</div>
+<div class="education-item">
+<h3>[ NOME DO CURSO ]</h3>
+<p>[ INSTITUIÇÃO ] · [ ANO DE CONCLUSÃO OU PERÍODO ]</p>
+</div>
+<div class="education-item">
+<h3>[ CURSO COMPLEMENTAR ]</h3>
+<p>[ INSTITUIÇÃO ] · [ CARGA HORÁRIA ]</p>
+</div>
+</div>
+</section>
 
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+<section id="competencias">
+<div class="container">
+<div class="section-heading">
+<span class="section-number">04 / QUALIFICAÇÕES</span>
+<h2>Competências profissionais</h2>
+<p>Conhecimentos, habilidades e qualificações.</p>
+</div>
+<div class="skills">
+<span class="skill">[ COMPETÊNCIA 01 ]</span>
+<span class="skill">[ COMPETÊNCIA 02 ]</span>
+<span class="skill">[ COMPETÊNCIA 03 ]</span>
+<span class="skill">[ COMPETÊNCIA 04 ]</span>
+<span class="skill">[ COMPETÊNCIA 05 ]</span>
+<span class="skill">[ COMPETÊNCIA 06 ]</span>
+</div>
+<br><br>
+<div class="section-heading"><h2>Idiomas</h2></div>
+<div class="grid">
+<div class="card"><h3>[ IDIOMA ]</h3><p>[ NÍVEL DE PROFICIÊNCIA ]</p></div>
+<div class="card"><h3>[ IDIOMA ]</h3><p>[ NÍVEL DE PROFICIÊNCIA ]</p></div>
+</div>
+</div>
+</section>
 
+<section id="certificacoes">
+<div class="container">
+<div class="section-heading">
+<span class="section-number">05 / CERTIFICAÇÕES</span>
+<h2>Cursos e qualificações</h2>
+<p>Capacitação e aperfeiçoamento profissional.</p>
+</div>
+<div class="grid">
+<div class="card"><h3>[ NOME DO CERTIFICADO ]</h3><p>[ INSTITUIÇÃO · ANO ]</p></div>
+<div class="card"><h3>[ NOME DO CERTIFICADO ]</h3><p>[ INSTITUIÇÃO · ANO ]</p></div>
+</div>
+</div>
+</section>
+
+<section id="contato">
+<div class="container">
+<div class="section-heading">
+<span class="section-number">06 / CONEXÕES</span>
+<h2>Contato profissional</h2>
+<p>Informações para contato e networking.</p>
+</div>
+<div class="contact-box">
+<div class="contact-item"><small>E-MAIL</small><p>[ SEU E-MAIL ]</p></div>
+<div class="contact-item"><small>TELEFONE</small><p>[ +55 95 99128-4859 ]</p></div>
+<div class="contact-item"><small>LINKEDIN</small><a href="[ LINK DO LINKEDIN ]">[ SEU LINKEDIN ]</a></div>
+<div class="contact-item"><small>LOCALIZAÇÃO</small><p>[ Boa-Vista · RORAIMA · BRASIL ]</p></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="container">
+<p>WESLLEY · CURRÍCULO PROFISSIONAL</p>
+<p>© <span id="year"></span> · Todos os direitos reservados.</p>
+</div>
+</footer>
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
